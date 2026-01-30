@@ -1,0 +1,6 @@
+duckdb
+prefect
+prefect-dbt
+dbt-duckdb
+pandas
+python-dotenv

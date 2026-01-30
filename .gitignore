@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+dbt_packages/
+target/
+logs/
+.prefect/
+dev.duckdb
+dev.duckdb.wal

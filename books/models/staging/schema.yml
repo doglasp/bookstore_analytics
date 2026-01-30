@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: livraria_origem
+    schema: raw_data
+    tables:
+      - name: books
+
+models:
+  - name: stg_books
+    description: "Tabela de staging de livros com tratamentos básicos de tipos"
+    columns:
+      - name: livro_id
+        description: "ID natural do livro"
+        tests:
+          - unique
+          - not_null
+      - name: titulo
+      - name: preco
+      - name: esta_disponivel
